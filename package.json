@@ -1,13 +1,19 @@
 {
   "name": "omit-deep-lodash",
   "description": "Omit object key/values recursively with lodash as only dependency.",
-  "version": "1.1.7",
+  "version": "1.1.7-lineaje-01",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "homepage": "https://github.com/odynvolk/omit-deep-lodash",
   "author": "Alexi Rahman (https://github.com/odynvolk)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/odynvolk/omit-deep-lodash.git"
+    "url": "https://github.com/lineaje-labs-gos/odynvolk-omit-deep-lodash"
   },
   "bugs": {
     "url": "https://odynvolk/omit-deep-lodash/issues"
